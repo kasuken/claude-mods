@@ -1,0 +1,10 @@
+{
+  "name": "where-am-i",
+  "version": "0.1.11-en",
+  "description": "A live recap above the prompt: the goal, what is happening now, what is waiting on you, the next step. /where for a longer one.",
+  "author": {
+    "name": "Hamza Zafar",
+    "url": "https://github.com/hamzafer"
+  },
+  "types": "./types/index.d.ts"
+}

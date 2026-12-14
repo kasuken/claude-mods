@@ -1,0 +1,15 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "kasuken", "url": "https://github.com/kasuken" },
+  "description": "My Claude Code mods, in one place so they can be restored on any computer",
+  "plugins": [
+    { "name": "brain-dump", "source": "./plugins/brain-dump", "description": "Turns a long, messy prompt into a four-part brief: the job, the why, the guardrails, what done means", "version": "0.3.1-en" },
+    { "name": "where-am-i", "source": "./plugins/where-am-i", "description": "Above the prompt: the goal, what Claude is doing now, what it needs from you, the next step. /where for the long version", "version": "0.1.11-en" },
+    { "name": "cache-clock", "source": "./plugins/cache-clock", "description": "Countdown until the chat's cache goes cold, with Keep warm to keep it warm", "version": "0.4.1-en" },
+    { "name": "effort-optimizer", "source": "./plugins/effort-optimizer", "description": "Before each prompt, suggests the right effort level", "version": "0.2.1-en" },
+    { "name": "chat-inventory", "source": "./plugins/chat-inventory", "description": "In this chat panel: to-dos, connectors, skills and files used in the chat", "version": "0.3.1-en" },
+    { "name": "reflect", "source": "./plugins/reflect", "description": "When you give Claude a rule, asks where to save it", "version": "0.2.1-en" },
+    { "name": "mods", "source": "./plugins/mods", "description": "/mods: the list of all mods, to turn them on and off", "version": "0.4.1-en" },
+    { "name": "pixel-pet", "source": { "source": "github", "repo": "lakmadev/pixel-pet" }, "description": "An animated pixel-art companion above your prompt that reacts to your session and your typing, with a live context meter (by lakmadev, MIT)" }
+  ]
+}

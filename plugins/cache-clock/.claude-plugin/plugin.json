@@ -1,0 +1,10 @@
+{
+  "name": "cache-clock",
+  "version": "0.4.1-en",
+  "description": "Above the prompt, counts down the time left before the chat's cache goes cold. Keep warm sends a small background ping to keep it warm",
+  "author": {
+    "name": "Ben AI",
+    "url": "https://www.benai.co"
+  },
+  "types": "./types/index.d.ts"
+}

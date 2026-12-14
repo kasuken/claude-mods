@@ -1,0 +1,10 @@
+{
+  "name": "mods",
+  "version": "0.4.1-en",
+  "description": "A Mods panel that finds every mod on this computer by itself, including ones installed from a marketplace. It turns each one on or off in all chats and opens the ones that have a side pane",
+  "author": {
+    "name": "Ben AI",
+    "url": "https://www.benai.co"
+  },
+  "types": "./types/index.d.ts"
+}

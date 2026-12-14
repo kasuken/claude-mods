@@ -1,0 +1,10 @@
+{
+  "name": "effort-optimizer",
+  "version": "0.2.1-en",
+  "description": "Reads every prompt, picks the effort level it needs with Ben's four questions and offers to switch to it. In auto mode it sets the level by itself",
+  "author": {
+    "name": "Ben AI",
+    "url": "https://www.benai.co"
+  },
+  "types": "./types/index.d.ts"
+}

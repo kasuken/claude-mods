@@ -1,0 +1,10 @@
+{
+  "name": "chat-inventory",
+  "version": "0.3.1-en",
+  "description": "A side pane called In this chat, showing the to-do list, connectors, context files and skills used in this chat",
+  "author": {
+    "name": "Ben AI",
+    "url": "https://www.benai.co"
+  },
+  "types": "./types/index.d.ts"
+}
